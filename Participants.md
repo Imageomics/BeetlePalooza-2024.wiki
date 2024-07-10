@@ -1,0 +1,4 @@
+| Name |GitHub ID |Institution |Interests |Skills |
+|------|--------|-----|-------------------|-------------------|
+| Hilmar Lapp [![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0001-9107-0714)| [hlapp](https://github.com/hlapp) | Duke University | FAIR data and software, data and model infrastructure for ML in biology | Collaborative research software engineering, technologies and best practices for automated and reproducible workflows; data and software licensing
+| Hsun-Yi Hsieh[![ORCID](https://orcid.org/sites/default/files/images/orcid_24x24.png)](https://orcid.org/0000-0003-2245-3695)| [hhsieh](https://github.com/hhsieh) | Michigan State University | Ecology, Machine Learning, Deep Learning, Image processing, workflow development, and FAIR and CARE data| R, SQL, supervised and unsupervised machine learning |

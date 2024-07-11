@@ -5,7 +5,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | Time | Activity | Lead |
 |------|----------|------|
 | 8:00am | _Arrival and getting set up_
-| 8:15 | Welcome | Hilmar Lapp, Diane Boghrat
+| 8:15 | Welcome | Tanya Berger-Wolf, Hilmar Lapp, Diane Boghrat
 | 8:30 | Keynote?
 | 9:10 | Intros?
 | 9:50 | Icebreaker?
@@ -17,7 +17,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | 1:30 | Bootcamps, work in subgroups
 | 3:00 | _Coffee break_
 | 3:15 | Bootcamps, work in subgroups
-| 6:30 | Dinner
+| 6:30 | Dinner on own at [Budd Dairy Food Hall](https://budddairyfoodhall.com/)
  
 ## Days 2-3 (Aug 13-14)
 * 9:00am - 5.00pm: Work in subgroups

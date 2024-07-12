@@ -17,7 +17,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | 1:30 | Bootcamps, work in subgroups
 | 3:00 | _Coffee break_
 | 3:15 | Bootcamps, work in subgroups
-| 6:30 | Dinner on own at [Budd Dairy Food Hall](https://budddairyfoodhall.com/)
+| 6:30 | Welcome Dinner at [Budd Dairy Food Hall](https://budddairyfoodhall.com/) (each pays own)
  
 ## Days 2-3 (Aug 13-14)
 * 9:00am - 5.00pm: Work in subgroups

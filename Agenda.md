@@ -27,6 +27,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 _Each subgroup to coordinate coffee breaks._
 
 ## Day 4 (Aug 15)
+* 9:00am - finalize report outs from subgroups
 * 11:30am 
   - _Catered lunch_
   - Report out from subgroups on accomplishments, challenges, follow-up plans

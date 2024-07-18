@@ -9,5 +9,7 @@
 
 * [Agenda](Agenda)
 * [Participants](Participants)
+* [Example Data](Example Data)
 * [Code of Conduct](https://github.com/Imageomics/BeetlePalooza-2024/blob/main/CODE_OF_CONDUCT.md)
+
 

@@ -2,3 +2,5 @@ To give you an idea of the Beetle images we will work with here are a couple of 
 
 [[https://github.com/Imageomics/BeetlePalooza-2024/blob/main/BeetleImage-A00000033619.jpg]]
 
+[[https://github.com/Imageomics/BeetlePalooza-2024/blob/main/BeetleImage-A00000046094.jpg]]
+

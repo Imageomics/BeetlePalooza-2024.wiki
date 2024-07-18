@@ -1,0 +1,2 @@
+To give you an idea of the Beetle images we will work with here are a couple of example images. To see the full set of images and the species identifications and data on measurements of elytra length and width that may be used as training data, go to 
+

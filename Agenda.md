@@ -5,7 +5,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | Time | Activity | Lead |
 |------|----------|------|
 | 8:00am | _Arrival and getting set up_
-| 8:15 | Imageomics introduction, Community Guidelines | Tanya Berger-Wolf, Hilmar Lapp, Diane Boghrat
+| 8:15 | Imageomics introduction, Workshop Guidelines | Tanya Berger-Wolf, Hilmar Lapp, Diane Boghrat
 | 9:00 | Stage setting presentations | Michelle Ramirez, Isadora Fluck, Sydne Record
 | 9:35 | Icebreaker
 | 10:20 | _Coffee Break_

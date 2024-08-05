@@ -7,7 +7,7 @@ _This is currently in draft stage and still developing. Input welcome, please us
 | 8:15am | _Arrival and getting set up_
 | 8:30 | Welcome | Tanya Berger-Wolf, Hilmar Lapp, Diane Boghrat
 | 9:00 | Stage setting presentations | Michelle Ramirez, Isadora Fluck, Sydne Record
-| 9:45 | Icebreaker
+| 9:35 | Icebreaker
 | 10:20 | _Coffee Break_
 | 10:30 | [Open Space](https://en.wikipedia.org/wiki/Open_Space_Technology) group pitches, part 1
 | 11:15 | Discussion and refinement 

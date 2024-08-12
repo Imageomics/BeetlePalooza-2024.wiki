@@ -24,4 +24,17 @@ _Document and/or link outcomes or results here when accomplished._
 
 ## Subgroup 5: Easy Traits with ML
 
+Workflow: 
+577 images of the beetles + code (phyton + R):
+
+Code:
+Input: image with multiple individuals
+Output: a data table with columns:
+- pictureID (that is linked to speciesID, plotID, siteID, etc);
+- individualID (that can be linked to the individual images);
+- elythra area;
+- elythra width;
+- elythra length;
+
+
 ## Subgroup 6: Gaps in Current Models and What Actually Matters

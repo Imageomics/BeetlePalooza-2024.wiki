@@ -24,6 +24,9 @@ _Document and/or link outcomes or results here when accomplished._
 
 ## Subgroup 5: Easy Traits with ML
 
+Members: Isadora Fluck, Michelle Ramirez, Jennifer Girón, S M Rayeed, Ekaterina Nepovinnykh, Dhanyapriya Somasundaram, Hojin Yoo, Sydne Record
+Goal: automate trait measurements from images
+
 Workflow: 
 577 images of the beetles + code (phyton + R):
 

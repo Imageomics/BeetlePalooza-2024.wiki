@@ -39,10 +39,11 @@ First step involves the identification of beetle specimens and getting species l
 
 Second step involves the create the SDMs models of beetle species using species occurrence data derived from computer vision techniques and associated climate data.
 
-Members:
--Khum Thapa-Magar, INSTARR, CU, Boulder
--Sarwan Ali, Georgia State University,
--Hsunyi Hsieh, Michigan State University
+* Members:  
+    - Khum Thapa-Magar, INSTARR, CU, Boulder
+    - Sarwan Ali, Georgia State University
+    - Hsunyi Hsieh, Michigan State University
+    -feel free join if anyone would like to
 
 
 ## Subgroup 3: Beetle ID and Ten Simple Rules

@@ -29,22 +29,7 @@ Matt
 Ernie
 (Elizabeth)
 
-## Subgroup 2: SDMs using AI-generated species data
-*Goal:
-We are interested to develop a Species distribution models (SDMs) using AI-generated species occurrence data and predicted the suitable habitats of sentinel taxa (beetle spp.) under various climate scenarios.
-
-*Methods: There is two steps process to accomplish our research goal. 
-
--First step involves the identification of beetle specimens and getting species location of each identified Indvidual using computer vision techniques. 
-
--Second step involves the create the SDMs models of beetle species using species occurrence data derived from computer vision techniques and associated climate data.
-
-* Members:  
-    - Khum Thapa-Magar, INSTARR, CU, Boulder
-    - Sarwan Ali, Georgia State University
-    - Hsunyi Hsieh, Michigan State University
-    -feel free join if anyone would like to
-
+## Subgroup 2: SDMs using AI-generated model
 
 ## Subgroup 3: Beetle ID and Ten Simple Rules
 
@@ -59,7 +44,9 @@ Goal: We want to see how far taxonomically BioClip can get in identifying indivi
 
 - Hilmar: 
 
-run 1 -  Bioclip on 6 known images individually per bar code (08984) and (08914);
+run 1 -  Bioclip on 6 known images individually per bar code 
+         samples run listed below
+         (08984, 08914, 08980, 08976, 40688, 40713...);
 
 taxonomists' assessment - in one case, runs convened to same tribe (a group of subgenera) for 08914; not 08984;
 
@@ -69,18 +56,43 @@ run 2 - to level of rank 'biochip predict --rank genus [range of images]
 Evan = going from subfamily to tribe - this is a huge leap
 
 Evan = Can we train Bioclip to get to assess each image and stop at the tribe level?
+Laura = a goal would be to get to genus - that would be a time-saver
 
-Imagining in-person tech workflow 
-(Laura and Evan agree, it be a time-saving improvement)
+Imagining an example in-person tech workflow 
   AI sort to tribe, then human tech can work on identification lower than tribe
   that would help eliminate a lot to be able to get to tribe (keys would be needed)
 
-Samples are from Wisconsin - same domain, 2 different locations (UNDE, STEI)
+Samples are from Wisconsin - same domain 05, 2 different locations (UNDE, STEI)
 
 Laura provided a file w/ all species found within Domain D5 - 
 every unique species ID returned has been included in the list
 
 ^ list to be used in BioClip to limit identification to that domain-specific list
+ filename D05_TaxaList.txt
+
+The NEON Domain 05 list represents specimens already found, that have been expert verified
+But this is not the list of what *could* be there (which is a larger number)
+
+Hilmar reran w/ the D05 list; Elizabeth helped w/ formatting table code
+
+efforts below all include D05 list as part of BioClip
+
+Evan - both of these are different species 
+     - AI found them too be different
+     - but they are in the vial as same species
+A00000008980-06  
+A00000008980-08  
+
+40688 - ran 10 subsets from this vial - correct ID is Synuchus impunctatus
+  
+40713 - correct ID for Bembidion transparens
+40688 - using the full image - with all the beetles in the image
+
+running it beetle by beetle - the ability to ID to correct taxon is variable
+running it as a full image with all beetles included - the correct ID is in the top 3
+
+conversation about how to optimize photos - on Evan's high-res images of their specimens
+now running EWIC_00001460, EWIC_0000353, EWIC_0000799, EWIC_0000801, EWIC_0001164
 
 
 

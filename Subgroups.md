@@ -55,3 +55,8 @@ Output: a data table with columns:
 
 
 ## Subgroup 6: Gaps in Current Models and What Actually Matters
+
+Members: Nathan, Blair, Alec, Parkash
+
+Goals: 
+- Identify where and why current CV models misidentify beetle species.

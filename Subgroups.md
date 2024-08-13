@@ -33,9 +33,39 @@ Ernie
 
 ## Subgroup 3: Beetle ID and Ten Simple Rules
 
-Goal: We want to see how far taxonomically BioClip can get in identifying individuals NEON beetles. 
+Goal: We want to see how far taxonomically BioClip can get in identifying individual NEON beetles. 
+
+- Run BioClip; 
+ run 1 - run on segmented images 
+ run 2 - run on unsegemented images
+ compare
+
+- open classification versus list of known taxa
+
+- Hilmar: 
+
+run 1 -  Bioclip on 6 known images individually per bar code (08984) and (08914);
+
+taxonomists' assessment - in one case, runs convened to same tribe (a group of subgenera) for 08914; not 08984;
+
+run 2 - to level of rank 'biochip predict --rank genus [range of images]
+  outcome - tribes not correct
+
+Evan = going from subfamily to tribe - this is a huge leap
+
+Evan = Can we train Bioclip to get to assess each image and stop at the tribe level?
+
+Imagining in-person tech workflow 
+(Laura and Evan agree, it be a time-saving improvement)
+  AI sort to tribe, then human tech can work on identification lower than tribe
+  that would help eliminate a lot to be able to get to tribe (keys would be needed)
+
+Samples are from Wisconsin - same domain, 2 different locations (UNDE, STEI)
+
 
 Members: Sydne Record, Isabelle Betancourt, Evan Waite, Laura Nagel, Kim Landsbergen, Hilmar Lapp, Elizabeth Campolongo
+
+
 
 ## Subgroup 4: Environmental AI Modeling Confidence
 

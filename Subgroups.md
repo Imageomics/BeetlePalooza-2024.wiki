@@ -16,6 +16,19 @@ _Document and/or link outcomes or results here when accomplished._
 
 ## Subgroup 1: Bucket of Bugs to BioClip
 
+
+Goal:
+We want A tool that lets us take photographic collections of individual Wild insects And be able to iteratively pass them through something like bioclip in order to rapidly id And refine IDs of insects taxonomically. 
+
+Ideally the program also runs offline as it will be used by field text gathering data and places where internet might not be great.
+
+
+Members:
+Andy
+Matt
+Ernie
+(Elizabeth)
+
 ## Subgroup 2: SDMs using AI-generated model
 
 ## Subgroup 3: Beetle ID and Ten Simple Rules

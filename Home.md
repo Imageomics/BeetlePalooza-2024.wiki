@@ -12,7 +12,7 @@
 * [Example Data](https://github.com/Imageomics/BeetlePalooza-2024/wiki/Example-Data)
 * [Code of Conduct](https://github.com/Imageomics/BeetlePalooza-2024/blob/main/CODE_OF_CONDUCT.md)
 
-
+[Compute Resources](https://docs.google.com/document/d/1vXvN7D6PtVEHv-5no8ptUA__Bfjy4UbZhhzW1K3Klpc/edit)
 
 **Motivation**
 The [National Ecological Observatory Network (NEON)](https://www.neonscience.org/) collects an unprecedented multitude of ecological and environmental data on a continental scale through field sampling and remote sensing. As part of the field sampling, NEON collects, counts, and identifies biological specimens of environmental indicator species and those filling ecologically important roles. The underlying processing of specimens is often manual and time consuming and is limited to taxonomic identification and counts. This presents a unique opportunity with potentially long-lasting impact to explore the potential and limitations of AI/ML-driven automation for biodiversity data collection efforts, including by developing and utilizing multi-modal ML computer vision models that take advantage of imagery, remote sensing, and environmental data.

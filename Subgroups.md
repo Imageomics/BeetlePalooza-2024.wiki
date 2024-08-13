@@ -35,6 +35,16 @@ Ernie
 
 Goal: We want to see how far taxonomically BioClip can get in identifying individual NEON beetles. 
 
+* Members:  
+    - Sydne Record
+    - Hilmar Lapp
+    - Evan Waite
+    - Laura Nagel
+    - Kim Landsbergen
+    - Isa Betancourt
+    - Elizabeth Campolongo
+
+---
 - Run BioClip; 
  run 1 - run on segmented images 
  run 2 - run on unsegemented images

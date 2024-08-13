@@ -23,6 +23,10 @@ _This is currently in draft stage and still developing. Input welcome, please us
 * 12-1pm: _Lunch (catered)_
 * 5:00pm Afternoon Standup: Accomplishments and challenges of the day, goals for next day
 
+August 13 - 6:30pm Evening Social (Optional): [Budd Dairy Food Hall](https://budddairyfoodhall.com/)
+
+August 14 - 6:30pm Evening Social (Optional): [The Kee](https://thekeecolumbus.com/)
+
 _Each subgroup to coordinate coffee breaks._
 
 ## Day 4 (Aug 15)

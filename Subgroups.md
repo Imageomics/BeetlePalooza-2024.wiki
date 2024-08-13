@@ -33,6 +33,10 @@ Ernie
 
 ## Subgroup 3: Beetle ID and Ten Simple Rules
 
+Goal: We want to see how far taxonomically BioClip can get in identifying individuals NEON beetles. 
+
+Members: Sydne Record, Isabelle Betancourt, Evan Waite, Laura Nagel, Kim Landsbergen, Hilmar Lapp, Elizabeth Campolongo
+
 ## Subgroup 4: Environmental AI Modeling Confidence
 
 ## Subgroup 5: Easy Traits with ML

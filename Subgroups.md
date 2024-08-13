@@ -62,6 +62,12 @@ Imagining in-person tech workflow
 
 Samples are from Wisconsin - same domain, 2 different locations (UNDE, STEI)
 
+Laura provided a file w/ all species found within Domain D5 - 
+every unique species ID returned has been included in the list
+
+^ list to be used in BioClip to limit identification to that domain-specific list
+
+
 
 Members: Sydne Record, Isabelle Betancourt, Evan Waite, Laura Nagel, Kim Landsbergen, Hilmar Lapp, Elizabeth Campolongo
 

@@ -29,7 +29,21 @@ Matt
 Ernie
 (Elizabeth)
 
-## Subgroup 2: SDMs using AI-generated model
+## Subgroup 2: SDMs using AI-generated species data
+Goal:
+We are interested to develop a Species distribution models (SDMs) using AI-generated species occurrence data and predicted the suitable habitats of sentinel taxa (beetle spp.) under various climate scenarios.
+
+Methods: There is two steps process to accomplish our research goal. 
+
+First step involves the identification of beetle specimens and getting species location of each identified Indvidual using computer vision techniques. 
+
+Second step involves the create the SDMs models of beetle species using species occurrence data derived from computer vision techniques and associated climate data.
+
+Members:
+-Khum Thapa-Magar, INSTARR, CU, Boulder
+-Sarwan Ali, Georgia State University,
+-Hsunyi Hsieh, Michigan State University
+
 
 ## Subgroup 3: Beetle ID and Ten Simple Rules
 

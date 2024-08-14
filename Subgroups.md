@@ -120,7 +120,25 @@ running it as a full image with all beetles included - the correct ID is in the 
 conversation about how to optimize photos - on Evan's high-res images of their specimens
 now running EWIC_00001460, EWIC_0000353, EWIC_0000799, EWIC_0000801, EWIC_0001164
 
+Day 3 wrap-up
 
+Sydne re-ran what we did yesterday, got rid of sub-species data
+Created summaries at the tribe, subfamily level
+What were scores for each image?
+
+Laura - been data wrangling to evaluate what the cumulative scores were at each of those taxonomic levels
+ Assigning flags, at each of those levels, what was right or wrong
+
+Isa - it would be interested to evaluate the number of training images with the Right/Wrong flag
+
+Elizabeth put together a script on Cyvers - where she summarized the training images for BioClip; 36 genera, how many images for training were used in BioClip runs
+
+Hilmar battling to get individually segmented images ready to run each image with its own reference domain list. This file structure needing shuffling and wrangling. 
+
+Goal for tomorrow - to run BioClip on all of the segmented images with the newly wrangled dataset (thank you Hilmar!)
+
+
+- - - - - - - - - - - - 
 
 Members: Sydne Record, Isabelle Betancourt, Evan Waite, Laura Nagel, Kim Landsbergen, Hilmar Lapp, Elizabeth Campolongo
 

@@ -24,10 +24,10 @@ Ideally the program also runs offline as it will be used by field text gathering
 
 
 Members:
-Elizabeth Campolongo
-Ernie Parke
-Andy Quitmeyer
-Matt Thompson
+* Elizabeth Campolongo
+* Ernie Parke
+* Andy Quitmeyer
+* Matt Thompson
 
 
 

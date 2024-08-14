@@ -29,7 +29,23 @@ Matt
 Ernie
 (Elizabeth)
 
-## Subgroup 2: SDMs using AI-generated model
+## Subgroup 2: SDMs using AI-generated data
+
+*Goal: Broad goal is to get computer vision generated species data and use those data for ecological application. Specifically, we want to develop the Species Distribution Models and predict the suitable habitats of beetle species under various climate scenario using computer vision identified species data.
+
+Task: This goal needs two steps of the work.
+
+* First task is to generate the Convolution Neural Network (CNN) model using NEON beetle image data and use this model for species identification of unknown sample bee species.
+* Second task is to get climate data for associated with identified species and conduct the species distribution models which produce the species map for their suitable habitat.
+
+* Members:  
+    - Khum Thapa-Magar, INSTAAR, University of Colorado
+    - Sarwan Ali, Georgia State University
+    - Hsunyi Hsieh, Michigan State University
+    - Feel free to join the group if you like
+
+
+
 
 ## Subgroup 3: Beetle ID and Ten Simple Rules
 

@@ -29,6 +29,9 @@ Matt
 Ernie
 (Elizabeth)
 
+Project Code:
+https://github.com/quitmeyer/bucket-o-bugs
+
 ## Subgroup 2: SDMs using AI-generated data
 
 *Goal: Broad goal is to get computer vision generated species data and use those data for ecological application. Specifically, we want to develop the Species Distribution Models and predict the suitable habitats of beetle species under various climate scenario using computer vision identified species data.

@@ -24,10 +24,12 @@ Ideally the program also runs offline as it will be used by field text gathering
 
 
 Members:
-Andy
-Matt
-Ernie
-(Elizabeth)
+Elizabeth Campolongo
+Ernie Parke
+Andy Quitmeyer
+Matt Thompson
+
+
 
 Project Code:
 https://github.com/quitmeyer/bucket-o-bugs

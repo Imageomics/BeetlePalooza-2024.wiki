@@ -156,6 +156,7 @@ Output: a data table with columns:
 - elythra width;
 - elythra length;
 
+Group5_b: Project Code: https://github.com/yoohj0416/predictbeetle
 
 ## Subgroup 6: Gaps in Current Models and What Actually Matters
 

@@ -161,7 +161,7 @@ Output: a data table with columns:
 
 Members: Nathan, Blair, Alec, Parkash
 
-Grad Cam for BioCLIP: https://github.com/mirkab/BeetlePalooza_2024_Mirka/tree/main
+Grad Cam for BioCLIP: https://github.com/mirkab/BeetlePalooza_2024_Mirka
 
 Goals: 
 - Identify where and why current CV models misidentify beetle species.

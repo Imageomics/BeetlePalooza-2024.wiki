@@ -1,18 +1,5 @@
 # Project subgroups
 
-_Please document your subgroup(s) here, following the template._
-
-## Subgroup \<NUMBER\>: _\<SUBGROUP TITLE\>_
-
-_Short description of the rationale and objective for your subgroup. You can include links to supplementary documentation that already exists._
-
-* Goal: _A succinct statement of what the group aims to accomplish_
-* Members:  
-    - \<GROUP MEMBER1\>
-    - \<GROUP MEMBER2\>
-    - etc
-
-_Document and/or link outcomes or results here when accomplished._
 
 ## Subgroup 1: Bucket of Bugs to BioClip
 

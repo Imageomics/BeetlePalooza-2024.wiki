@@ -162,6 +162,7 @@ Output: a data table with columns:
 Members: Nathan, Blair, Alec, Parkash
 
 Grad Cam for BioCLIP: https://github.com/mirkab/BeetlePalooza_2024_Mirka
+
 Grad Cam for ResNet-50: https://github.com/parkash-ps/Imageomics-Beetlepalooza-2024
 
 Goals: 

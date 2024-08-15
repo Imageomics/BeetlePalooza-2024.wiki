@@ -34,4 +34,4 @@ _Each subgroup to coordinate coffee breaks._
 * 11:30am 
   - _Catered lunch_
 * 11:45am Report out from subgroups on accomplishments, challenges, follow-up plans
-* 1:00pm Wrap up
+* 1:30pm Wrap up

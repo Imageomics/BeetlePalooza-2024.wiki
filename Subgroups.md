@@ -19,7 +19,7 @@ Members:
 
 
 Project Code:
-https://github.com/quitmeyer/bucket-o-bugs
+https://github.com/Digital-Naturalism-Laboratories/bucket-o-bugs
 
 ## Subgroup 2: SDMs using AI-generated data
 

@@ -150,7 +150,7 @@ Workflow:
 * Subset beetle image dataset to include only 5 beetle species for proof-of-concept simplicity
 * Identify abiotic and biotic ecosystem features of interest based on relevance to beetle niche
 * Extract NEON ecosystem data of interest for year 2018 and link to beetle images
-* Train and test AI models in identifying beetle species from (1) beetle image subset including image-encoded metadata (2) beetle image subset NOT including image-encoded metadata
+* Train and test AI models in identifying beetle species from (1) beetle image subset including image-encoded metadata and (2) beetle image subset NOT including image-encoded metadata
 * Compare AI model accuracy from (1) and (2) above
 
 Project code: https://github.com/Imageomics/EcoPalette/tree/main

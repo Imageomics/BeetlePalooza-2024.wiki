@@ -134,7 +134,7 @@ Goal for tomorrow - to run BioClip on all of the segmented images with the newly
 
 Members: Sydne Record, Isabelle Betancourt, Evan Waite, Laura Nagel, Kim Landsbergen, Hilmar Lapp, Elizabeth Campolongo
 
-Group 3 code is in a group 3 folder in this repository.
+Group 3 code is in a [group 3 folder](https://github.com/Imageomics/BeetlePalooza-2024/tree/main/Group3) in this repository.
 
 ## Subgroup 4: EcoPalette: Integration of environmental data into species images to improve model accuracy 
 

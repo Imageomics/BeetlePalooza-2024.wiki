@@ -36,7 +36,7 @@ Task: This goal needs two steps of the work.
     - Hsunyi Hsieh, Michigan State University
     - Feel free to join the group if you like
 
-
+Project Code: https://github.com/Imageomics/sdm-beetlepalooza
 
 
 ## Subgroup 3: Beetle ID and Ten Simple Rules

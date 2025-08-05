@@ -1,4 +1,3 @@
-_This is currently in draft stage and still developing. Input welcome, please use the [issue tracker](https://github.com/Imageomics/BeetlePalooza-2024/issues)._
 
 ## Day 1 (Aug 12)
 

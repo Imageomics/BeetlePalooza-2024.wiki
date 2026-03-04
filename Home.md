@@ -1,4 +1,4 @@
-## BeetlePalooza 2024: 
+## BeetlePalooza 2024 [![DOI](https://zenodo.org/badge/797486172.svg)](https://doi.org/10.5281/zenodo.15272136)
 
 <img src="https://raw.githubusercontent.com/Imageomics/BeetlePalooza-2024/main/Beetlepalooza-2024-logo.png" width="50%" align="right"/>
 
